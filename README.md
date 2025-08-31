@@ -1,5 +1,9 @@
 # SkillSync
 
+Name: Sven Heidschmidt
+
+HAW-Hamburg
+
 ## Voraussetzungen
 
 - Python 3.9 oder neuer  
