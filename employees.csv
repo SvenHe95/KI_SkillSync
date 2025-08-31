@@ -1,0 +1,61 @@
+id,name,role,skills,interests,years_experience
+1,Anna Müller,project_lead,"python,react,mlops","project management",8
+2,Max Schmidt,data_scientist,"python,mlops,docker,agile","",5
+3,Julia Becker,ml_engineer,"python,mlops,docker,agile","",4
+4,Tom Fischer,frontend,"react,python,agile","",3
+5,Lisa Meier,backend,"python,docker,mlops","",5
+6,Julia Fischer,project_lead,"agile,communication","",10
+7,Markus Braun,data_scientist,"python,statistics","",7
+8,Clara Hoffmann,ml_engineer,"mlops,cloud","",5
+9,David Weber,frontend,"typescript,vue","",4
+10,Stefan Meier,backend,"java,spring","",9
+11,Laura Klein,project_lead,"kanban,leadership","",12
+12,Jan Richter,data_scientist,"r,python","",6
+13,Emily Schröder,ml_engineer,"deep learning,mlops","",3
+14,Paul Krüger,frontend,"react,css","",2
+15,Marie Schulz,backend,"python,flask","",5
+16,Tim Neumann,project_lead,"scrum,planning","",11
+17,Alexandra Wolf,data_scientist,"sql,data analysis","",8
+18,Jonas Zimmer,ml_engineer,"pytorch,mlops","",4
+19,Philipp Graf,frontend,"angular,typescript","",6
+20,Vanessa Busch,backend,"nodejs,docker","",7
+21,Leon Schrader,ml_engineer,"mlops,python","",2
+22,Franziska Bauer,frontend,"typescript,design","",5
+23,Michael König,backend,"go,microservices","",8
+24,Petra Sommer,project_lead,"communication,conflict management","",15
+25,Simon Weber,data_scientist,"python,visualization","",4
+26,Isabel Frank,ml_engineer,"mlops,cloud","",6
+27,Robert Klein,frontend,"react,typescript","",7
+28,Melanie Schwarz,backend,"python,security","",9
+29,Johannes Fuchs,project_lead,"agile,leadership","",13
+30,Carla Busch,data_scientist,"sql,ml","",5
+31,Kevin Groß,ml_engineer,"mlops,deep learning","",3
+32,Heike Zimmermann,frontend,"vue,css","",4
+33,Martin Berger,backend,"java,devops","",10
+34,Sonja Richter,project_lead,"kanban,planning","",8
+35,Daniel Schmitt,data_scientist,"python,statistics","",6
+36,Jessica Wolf,ml_engineer,"mlops,cloud","",7
+37,Oliver Hahn,frontend,"angular,typescript","",5
+38,Patricia Lorenz,backend,"nodejs,docker","",8
+39,Erik Neumann,project_lead,"scrum,communication","",12
+40,Antonia Weiß,data_scientist,"r,data analysis","",7
+41,Anna Müller,project_lead,"python,react,mlops","project management",8
+42,Max Schmidt,data_scientist,"python,mlops,docker,agile","",5
+43,Julia Becker,ml_engineer,"python,mlops,docker,agile","",4
+44,Tom Fischer,frontend,"react,python,agile","",3
+45,Lisa Meier,backend,"python,docker,mlops","",5
+46,Peter Sommer,data_scientist,"python,react,mlops,docker,agile","",7
+47,Clara Weber,ml_engineer,"python,mlops,react,docker","",6
+48,Frank Schulz,frontend,"react,python,mlops,agile","",5
+49,Stefan König,backend,"python,mlops,docker,react","",8
+50,Julia Wagner,project_lead,"python,mlops,react,agile","",10
+51,Lisa Becker,frontend,react,javascript,4
+52,Tom Wagner,backend,nodejs,typescript,6
+53,Sarah Klein,ml_engineer,mlops,deep learning,5
+54,Jonas Weber,data_scientist,python,statistics,7
+55,Emily Roth,project_lead,agile,team management,10
+56,David Schulz,backend,python,docker,8
+57,Julia Hoffmann,frontend,vuejs,design,3
+58,Markus Braun,ml_engineer,python,cloud,6
+59,Clara Fischer,data_scientist,python,visualization,4
+60,Paul König,project_lead,scrum,cloud,9

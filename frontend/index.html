@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSync</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>SkillSync Team Builder</h1>
+        <form id="project-form">
+            <textarea id="project-text" placeholder="Projektbeschreibung, Teamgröße, Rollen, Ziel usw. alles hier eingeben..." required></textarea>
+            <button type="submit">Team vorschlagen (LLM)</button>
+        </form>
+        <div id="results" style="display:none;">
+            <h2>Teamvorschlag</h2>
+            <div id="team-cards"></div>
+            <canvas id="coverage-chart"></canvas>
+            <div id="missing-must"></div>
+            <div id="unfilled-roles"></div>
+        </div>
+    </div>
+</body>
+</html>
