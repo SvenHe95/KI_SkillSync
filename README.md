@@ -150,30 +150,6 @@ Muss-Skills: python, mlops, docker.
 - Das Frontend kommuniziert mit dem Backend über `localhost:8000`. Stelle sicher, dass das Backend läuft, bevor du das Frontend verwendest.
 - Lange Texte werden intern in Chunks verarbeitet (siehe `llm.py`).
 
-## Fehlerbehebung
-
-Falls du auf Probleme mit PyTorch oder `sentence-transformers` stößt, insbesondere den Fehler `NotImplementedError: Cannot copy out of meta tensor`, kann es helfen, das Modell explizit auf der CPU zu laden.
-
-Dazu bearbeite die Datei `backend/llm.py` und stelle sicher, dass das Modell mit folgendem Parameter geladen wird:
-
-```python
-model = SentenceTransformer("all-MiniLM-L6-v2", device="cpu")
-```
-
-Falls nötig, installiere eine kompatible Version von PyTorch:
-
-```bash
-pip uninstall -y torch torchvision torchaudio
-pip install torch==1.13.1 torchvision==0.14.1 --extra-index-url https://download.pytorch.org/whl/cpu
-```
-
-Starte anschließend das Backend neu:
-
-```bash
-uvicorn app:app --reload
-```
-
----
 
 **SkillSync ist ein Prototyp!**  
 Das System dient Demonstrationszwecken und unterstützt aktuell nur die beschriebenen Anwendungsfälle. Kreative oder sehr unstrukturierte Eingaben können zu unerwarteten Ergebnissen führen. Verwende die Beispiel-Prompts als Vorlage für zuverlässige Resultate.
